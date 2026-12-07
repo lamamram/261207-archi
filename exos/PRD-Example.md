@@ -54,12 +54,12 @@ Listez et décrivez les parties prenantes impliquées dans le projet en précisa
 Détaillez les fonctionnalités spécifiques que le produit doit posséder. pour décrire la façon dont les utilisateurs interagiront avec le produit et ce que le produit doit accomplir.
 
 | # | EXIGENCE | EXIGENCE PARENT | RELATION | PACKAGE |
-|---|---|---|---|
+|---|---|---|---|---|
 | F1 | cloturer la formation  | | | core |
 | F2 | compléter présence | F1 | containment | core |
 | F3 | comléter éval | F1 | containment | core |
 | F4 | créer une signature | F2 | deriveReq | core |
-| F5 | sélectionner formation | F2, F3 | deriveReq | support |
+| F5 | sélectionner formation | core | deriveReq | support |
 | F6 | s'authentifier | F5 | deriveReq | support |
 
 ---
