@@ -1,0 +1,31 @@
+exemple de schéma BPMN d'un flux métier
+"""
+domaines/acteurs: administration, formateur, client 
+en début de journée de formation, 2 flux parallèles
+1/ manuel: en tant que formateur, tout en faisant cours, j'attends 30 min et je contrôle les absences
+   soit pas d'absence -> fini
+   soit absence -> pour chaque absence, envoyer message vers l'administration tout en faisant cours -> fini
+                -> pour chaque absence, l'administration envoie un message au client -> fini
+
+2/ automatique: une tâche auto attend 60 min pour contôler les signatures
+                -> pour chaque absence, envoyer un message au client sans signature -> fini
+"""
+
+----------------------------------------------------------
+exemple de prompt de génération de diagrammes d'exigence
+"""
+à partir d'un PRD et le vocabulaire du diagramme.
+
+génère un diagramme d'exigences :
+(requirementDiagram, https://mermaid.js.org/syntax/requirementDiagram.html) 
+au format mermaid 
+à partir des sections Exigences Fonctionnelles et Exigences Non Fonctionnelles 
+du document <file_path>, 
+avec 
+   - le nom des exigences en tant que nom de requirements, 
+   - les attributs suivants (id, texte) 
+   - et la catégorie en tant que stéréotype, 
+ajoute un code couleur pour les catégories (utilisability, availability, scalabality, simple exigence) 
+quand une exigence est demandée par plusieurs autres, utiliser le package pour les trouver
+générer dans exos\<output>.mmd
+"""
