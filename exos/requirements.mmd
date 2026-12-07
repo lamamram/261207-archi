@@ -1,0 +1,62 @@
+requirementDiagram
+
+    %% Stéréotype = catégorie : requirement (simple), interfaceRequirement (utilisabilité),
+    %% physicalRequirement (availability), performanceRequirement (scalability)
+
+    requirement "cloturer la formation":::simple {
+        id: F1
+        text: "cloturer la formation"
+    }
+
+    requirement "compléter présence":::simple {
+        id: F2
+        text: "compléter présence"
+    }
+
+    requirement "comléter éval":::simple {
+        id: F3
+        text: "comléter éval"
+    }
+
+    requirement "créer une signature":::simple {
+        id: F4
+        text: "créer une signature"
+    }
+
+    requirement "sélectionner formation":::simple {
+        id: F5
+        text: "sélectionner formation"
+    }
+
+    requirement "s'authentifier":::simple {
+        id: F6
+        text: "s'authentifier"
+    }
+
+    interfaceRequirement "utiliser widget d&d":::usabilite {
+        id: NF1
+        text: "utiliser widget d&d"
+    }
+
+    %% Package regroupant les exigences parentes de F5 (F2 et F3)
+    element "package F2-F3" {
+        type: package
+    }
+
+    %% containment
+    "cloturer la formation" - contains -> "compléter présence"
+    "cloturer la formation" - contains -> "comléter éval"
+    "créer une signature" - contains -> "utiliser widget d&d"
+    "package F2-F3" - contains -> "compléter présence"
+    "package F2-F3" - contains -> "comléter éval"
+
+    %% deriveReq
+    "créer une signature" - derives -> "compléter présence"
+    "sélectionner formation" - derives -> "package F2-F3"
+    "s'authentifier" - derives -> "sélectionner formation"
+
+    %% Codes couleur par catégorie
+    classDef simple fill:#dbeafe,stroke:#1d4ed8,color:#1e3a8a
+    classDef usabilite fill:#dcfce7,stroke:#15803d,color:#14532d
+    classDef availability fill:#fef9c3,stroke:#a16207,color:#713f12
+    classDef scalability fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d
