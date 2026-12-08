@@ -53,4 +53,7 @@ option 2: simple passerelle open-source Nginx car on a la compétence, que le p�
 * on décide de ne pas chiffrer dans le environnement de prod
 ## Liens
 
+![alt text](adr-0001-ajout-gateway.png)
+
+
 [Liens vers les documents de référence, les discussions, les benchmarks, etc.]
