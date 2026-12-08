@@ -1,8 +1,8 @@
-# ADR-00XX : [Title of the decision]
+# ADR-0001 : Ajout d'une passerelle d'API
 
 ## Statut
 
-Accepted | Rejected | Deprecated | Superseded REF
+Accepted
 
 ## Contexte et problème
 
